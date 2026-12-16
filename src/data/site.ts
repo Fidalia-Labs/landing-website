@@ -3,6 +3,7 @@ export const site = {
   name: 'Fidalia Labs',
   legalName: 'Fidalia Labs LLC',
   email: 'info@fidalialabs.com', 
+  address: 'Fidalia Labs LLC, 150 Omar st, Struthers, OH 44471',
   tagline: 'We design and build mobile apps people love.',
   description:
     'Fidalia Labs LLC is a mobile app studio. We design, build, and launch thoughtful iOS and Android apps.',

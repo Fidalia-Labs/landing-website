@@ -4,7 +4,10 @@ const year = new Date().getFullYear();
 ---
 <footer class="site-footer">
   <div class="container">
-    <span>© {year} {site.legalName}. All rights reserved.</span>
+    <div class="footer-info">
+      <span>© {year} {site.legalName}. All rights reserved.</span>
+      <address>{site.address}</address>
+    </div>
     <nav aria-label="Legal">
       <a href="/privacy">Privacy</a>
       <a href="/terms">Terms</a>
