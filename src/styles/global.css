@@ -18,20 +18,21 @@
   --err: #b3261e;
   color-scheme: light;
 }
+/* Dark palette taken from fidalia-lockup-on-dark.svg: bg #221F1B, text #FAF8F4, accent #E07B4F */
 :root[data-theme='dark'] {
-  --ink: #f2eee7;
-  --ember: #e98a5f;
-  --ember-dark: #f0a07a;
-  --paper: #171513;
-  --paper-2: #201d1a;
-  --muted: #b3ada3;
-  --card: #26221f;
-  --line: rgba(242,238,231,.1);
-  --line-strong: rgba(242,238,231,.25);
+  --ink: #faf8f4;
+  --ember: #e07b4f;
+  --ember-dark: #e07b4f;
+  --paper: #221f1b;
+  --paper-2: #2b2723;
+  --muted: #bdb7ad;
+  --card: #2e2a26;
+  --line: rgba(250,248,244,.1);
+  --line-strong: rgba(250,248,244,.25);
   --shadow: rgba(0,0,0,.5);
-  --footer-bg: #0f0d0c;
-  --footer-fg: #b3ada3;
-  --notice-bg: #2c231d;
+  --footer-bg: #1a1815;
+  --footer-fg: #bdb7ad;
+  --notice-bg: #33291f;
   --ok: #6fcf8d;
   --err: #ff8a80;
   color-scheme: dark;

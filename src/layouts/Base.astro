@@ -27,7 +27,7 @@ const ogImage = new URL('/brand/fidalia-lockup.png', Astro.site);
         try { t = localStorage.getItem('theme'); } catch (e) {}
         if (t !== 'light' && t !== 'dark') t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
         document.documentElement.dataset.theme = t;
-        if (t === 'dark') document.querySelector('meta[name="theme-color"]').content = '#171513';
+        if (t === 'dark') document.querySelector('meta[name="theme-color"]').content = '#221F1B';
       })();
     </script>
     <link rel="canonical" href={canonical} />
